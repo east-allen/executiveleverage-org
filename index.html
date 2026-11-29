@@ -45,13 +45,14 @@ body{background:transparent}html,body{overflow-x:hidden}a,p,li,.row,.q{overflow-
 @keyframes fly{0%{opacity:0;filter:blur(10px);transform:translate(var(--fx,0),var(--fy,40vh)) rotate(var(--fr,0deg)) scale(var(--fs,.8))}60%{opacity:1;filter:blur(0)}100%{opacity:1;filter:blur(0);transform:none}}
 header,section,footer{animation:fly 1.6s cubic-bezier(.2,.8,.2,1) both}header{animation-delay:.05s}section:nth-of-type(1){animation-delay:.25s;--fx:-12vw;--fr:-4deg}section:nth-of-type(2){animation-delay:.45s;--fx:10vw;--fr:3deg}section:nth-of-type(3){animation-delay:.65s;--fx:-8vw;--fr:-2deg}section:nth-of-type(n+4){animation-delay:.85s}
 @media (prefers-reduced-motion:reduce){header,section,footer{animation:none}}
+.leadbox{margin:18px auto 0;padding:14px 16px;max-width:32em}.leadbox .lead{margin:0}
 </style>
 </head><body><video id="elfilm" src="/el-film.mp4" muted playsinline autoplay loop aria-hidden="true"></video><main>
 <header>
 <img class="mark" src="/el.png" alt="Executive Leverage EL lettermark" width="512" height="512">
 <h1 class="au">Executive Leverage</h1>
 <p class="sub">Research &amp; Development</p>
-<p class="lead">We research, build and test Source Life with neurodivergent people: one voice-first surface that plans, remembers and follows up, so the person can spend their energy on the work only they can do.</p>
+<div class="glass-sm leadbox"><p class="lead">We research, build and test Source Life with neurodivergent people: one voice-first surface that plans, remembers and follows up, so the person can spend their energy on the work only they can do.</p></div>
 </header>
 
 <section class="glass"><span class="k">Status</span><h2>A nonprofit in formation</h2>
